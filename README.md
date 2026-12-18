@@ -4,12 +4,15 @@ A single-file, offline flashcard app for Italian A1 vocabulary (lessons 1–10),
 
 ## Features
 
-- Flashcards with the Italian word, Persian meaning, part of speech, gender, and an A1 example sentence with Persian translation
-- Definite articles and plurals for nouns, and forms for adjectives
+- Flashcards with the Italian word, Persian meaning, part of speech, gender, and an A1 example sentence with its Persian translation
+- Definite articles and plurals for nouns; two- or four-form adjectives
 - Italian text-to-speech (uses the browser's Italian voice)
-- Search and lesson filter
+- Global search (Italian, Persian, and example sentences), lesson filter, and shuffle
 - List view with all words of a lesson
-- Shuffle
+- Swipe left/right on the card to move between words on mobile
+- Draggable progress bar to jump to any position quickly
+- Resume where you left off: the app reopens on the same card, lesson, search and view
+- Bookmark a word and jump back to it later
 - Light and dark theme (follows your system setting)
 
 ## Usage
@@ -23,6 +26,8 @@ Keyboard shortcuts (Flashcard mode):
 | Space | Flip card |
 | ← / → | Previous / next |
 | S | Speak the Italian word |
+
+Your position and bookmark are stored in the browser's local storage, so they are kept between visits on the same browser and device.
 
 ## Data
 
